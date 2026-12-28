@@ -1,0 +1,89 @@
+<!-- about.html -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>(function(){var d=document.documentElement,best=null,ts=-1;function p(s){var m=/^(dark|light)\|(\d+)$/.exec(s||'');if(m&&+m[2]>=ts){ts=+m[2];best=m[1]}}try{p(localStorage.getItem('theme2'))}catch(e){}try{p(sessionStorage.getItem('theme2'))}catch(e){}var w=/(?:^|;)theme2=((?:dark|light)\|\d+)/.exec(window.name);if(w)p(w[1]);if(!best)best=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';d.dataset.theme=best;try{if(sessionStorage.getItem('veil'))d.classList.add('veil-on')}catch(e){}})()</script>
+<title>À propos — Portfolio 2026</title>
+<meta name="description" content="Présentation, parcours et compétences.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Lexend+Deca:wght@300;400;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="apropos">
+<canvas id="ink" aria-hidden="true"></canvas>
+
+<header class="header">
+  <a href="index.html" class="brand" aria-label="Accueil">
+    <img class="logo logo--light" src="img/logo-light.png" alt="Logo">
+    <img class="logo logo--dark" src="img/logo-dark.png" alt="Logo">
+  </a>
+  <nav class="nav" aria-label="Navigation principale">
+    <a href="index.html">Accueil</a>
+    <a href="projet.html">Projets</a>
+    <a href="about.html" class="active" aria-current="page">À propos</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div class="tools">
+    <button class="theme" id="theme" aria-label="Changer de thème"><span></span></button>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="overlay" id="overlay">
+  <a href="index.html">Accueil</a>
+  <a href="projet.html">Projets</a>
+  <a href="about.html">À propos</a>
+  <a href="contact.html">Contact</a>
+</div>
+
+<main>
+  <section class="section page-top">
+    <svg class="stk stk--page" style="--s:110px;--r:-10deg" viewBox="0 0 100 100" aria-hidden="true"><use href="#s-skull"/></svg>
+    <p class="eyebrow reveal">À propos</p>
+    <h2 class="reveal">Qui suis-je ?</h2>
+
+    <div class="about reveal">
+      <div class="media t2 portrait"><img src="img/portrait.jpg" alt="Portrait" onerror="this.remove()"></div>
+      <div class="about__txt">
+        <p>Je m’appelle Nolann Serer, étudiant en 2e année de BUT MMI à l’IUT de Bobigny (Université Sorbonne Paris Nord). Mon terrain de jeu se situe au croisement du graphisme, de l’UX/UI, de l’audiovisuel et de la création web</p>
+        <p>ce qui me plaît avant tout, c’est de concevoir : imaginer un point de départ, chercher des idées de visuels, de formats ou de dispositifs et donner du relief à un concept.
+
+Sur le terrain, je passe facilement d’un support à l’autre : cadrage, montage et étalonnage d’un court-métrage ou d’un documentaire (Railroad Blues, L’univers de Mr Fessol), identité visuelle, mise en page éditoriale ou maquette interactive (Treble, GreenWalk, Maquette Nintendo). La musique (guitare, composition, MAO) et la photo nourrissent aussi ma façon de penser le rythme, l’ambiance et le cadre.</p>
+        <p>Je sais toujours répondre aux attentes d’un brief, d’une équipe ou d’un client, tout en y insufflant mes inspirations et ma créativité. Quel que soit le format, j’ai la casquette qu’il faut pour que chaque projet ait sa place avec moi.</p>
+        <a class="btn btn--big" href="cv.pdf" download>Télécharger mon CV
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <h3 class="sub reveal">Parcours</h3>
+    <ol class="timeline reveal">
+      <li><b>2026</b><div><h4>Etudiant en deuxième année au BUT MMI</h4><p> Métiers parcours Création Numérique</p></div></li>
+      <li><b>2024</b><div><h4>Obtention du Baccalauréat</h4><p>Mention Très bien</p></div></li>
+      <li><b>2022</b><div><h4>Lycée</h4><p>Voie général (spécialité Mathématique / NSI)</p></div></li>
+    </ol>
+
+    <h3 class="sub reveal">Compétences</h3>
+    <ul class="tags reveal">
+      <li>Direction artistique</li><li>Identité visuelle</li><li>Photographie</li><li>Motion design</li><li>Montage vidéo</li><li>Étalonnage</li><li>Communication numérique</li>
+    </ul>
+
+    <h3 class="sub reveal">Outils</h3>
+    <ul class="tags reveal">
+      <li>Suite Adobe</li><li>Figma</li><li>Canva</li><li>DaVinci Resolve</li><li>FL Studio</li><li>Trello</li><li>Microsoft Office</li>
+    </ul>
+
+    <div class="center reveal"><a class="btn btn--big" href="contact.html">Me contacter</a></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <nav class="footer__nav"><a href="projet.html">Projets</a><a href="about.html">À propos</a><a href="contact.html">Contact</a></nav>
+  © 2026 — Tous droits réservés
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
